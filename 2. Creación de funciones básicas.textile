@@ -1,5 +1,5 @@
 <h2>Ejercicio 1.</h2>
-<h3>Objetivo: crear y ejecutar un módulo subrutina de hola mundo</h3>
+<h3>Objetivo: crear y ejecutar un módulo o sub procedimiento, de tipo  hola mundo</h3>
 
 - Abrir el editor de VBA dentro de excel
 **Creación de módulo**.
@@ -23,3 +23,28 @@ En el siguiente renglon se usa una función que se llama **MsgBox**, consta de u
 Al ejecutarse este modulo dentro de excel la funcón MsgBox visualizará una caja de texto en donde aparecer'a la información que coloques entre las comillas dobles, como se observa en la figura siguiente:
 !http://campitos-ley.whelastic.net/curso-excel/modulo1resultado.png(Modulo hola mundo)!
 
+<h2>Ejercicio 2</h2>
+<h3>Creación de una función y su invocación en un Sub procedimiento</h3>
+
+Dentro de VBA también puedes crear funciones que devuelvan valores para su posterior uso dentro de un sub procedimiento.
+
+*Creación de la función*
+El el modulo anterior y despues de cerra la sub vas a agregar la función siguiente:
+
+<pre><code>
+Function sumarDos(arg1, arg2)
+sumarDos = arg1 + arg2
+End Function
+</code></pre>
+Observa que al terminar de escribir el primer renglon y dar enter automáticamenbte se agrega el renglón End Function. ESta función recibe dos parámetros, en este caso arg1 y arg2; despues de declarar la funcion , donde se incluye su nombre y los parametros que recibe *Function sumarDos(arg1, arg2)* el siguiente paso es introducir el cuerpo o lógica de la funcion, en la lógica usando el nombre que pusiste a la función se realiza las o la operacion que desees, en ese caso es solamente la suma de los dos parámetros, los cuales son asignados al nombre de la función. Este será el retorno que dará la función cuando se invoque en un módulo.
+
+*Invocación de la función en el módulo anterior*
+Vas modificar el módulo del ejercicio uno para que quede de la siguiente manera:
+<pre><code>
+Sub sumar()
+
+MsgBox "La suma es " & sumarDos(7, 3)
+End Sub
+</code></pre>
+
+Observa que een MsgBox se invoca la función con dos parámetros: 7 y 3; como la función sumadDios regresa la suma de los parámetros que se le pasan el MsgBox  imprime el tipo de retorno de ésta. Al ejecutar el macro observarás impreso el mensaje *La suma es 10*.
