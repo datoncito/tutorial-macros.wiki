@@ -7,10 +7,11 @@ Ir a la sessión de Modulos  dar click derecho- seleccionar insertar y crear mó
 
 
 **Crear el modulo** Un modulo es una subrutina, éste módulo es el típico hola mundo escribir el código siguiente:
-`Sub sumar()
+<pre><code>Sub sumar()
 suma = 1 + 5
 MsgBox "La suma es" & suma
-End Sub`
+End Sub
+</code></pre>
 
 El renglón Sub sumar() genera la subrutina que se llamará suma (así lo encontrarás con este nombre en los libros
 de macros de excel. Al dar enter en el editor de excel automáticamente aparece el renglón End Sub, el cual da por terminada esta subrutina, entre estos dos renglones se escribe el código vba de lógica de lo que quieras que haga tu macro.<br>
