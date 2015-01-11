@@ -13,9 +13,10 @@ MsgBox "La suma es" & suma
 End Sub
 </code></pre>
 
-El renglón Sub sumar() genera la subrutina que se llamará suma (así lo encontrarás con este nombre en los libros
-de macros de excel. Al dar enter en el editor de excel automáticamente aparece el renglón End Sub, el cual da por terminada esta subrutina, entre estos dos renglones se escribe el código vba de lógica de lo que quieras que haga tu macro.<br>
+El renglón Sub sumar() genera la subrutina que se llamará suma (así lo encontrarás con este nombre en los libros de macros de excel. 
+
+Al dar enter en el editor de excel automáticamente aparece el renglón End Sub, el cual da por terminada esta subrutina, entre estos dos renglones se escribe el código vba de lógica de lo que quieras que haga tu macro.<br>
 En este caso el macro contiene el renglon **suma=1+5**;, se declara una variable que se llama suma y se asigna el valor 1+5.<br><br>
-En el siguiente renglon se usa una función que se llama **MsgBox**, consta de una cade de caracteres encerradas entre comillas doble, adicionalmente se puede concatenar (pegar) una o mas variables uniéndose con el signo **&**
+En el siguiente renglon se usa una función que se llama **MsgBox**, consta de una cadena de caracteres encerradas entre comillas doble, adicionalmente se puede concatenar (pegar) una o mas variables uniéndose con el signo **&**
 Al ejecutarse este modulo dentro de excel la funcón MsgBox visualizará una caja de texto en donde aparecer'a la información que coloques entre las comillas dobles, como se observa en la figura siguiente:
 ![modulo 1 resultado](http://campitos-ley.whelastic.net/curso-excel/modulo1resultado.png)
