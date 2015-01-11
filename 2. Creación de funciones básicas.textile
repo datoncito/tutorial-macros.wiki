@@ -36,7 +36,7 @@ Function sumarDos(arg1, arg2)
 sumarDos = arg1 + arg2
 End Function
 </code></pre>
-Observa que al terminar de escribir el primer renglon y dar enter automáticamenbte se agrega el renglón End Function. ESta función recibe dos parámetros, en este caso arg1 y arg2; despues de declarar la funcion , donde se incluye su nombre y los parametros que recibe *Function sumarDos(arg1, arg2)* el siguiente paso es introducir el cuerpo o lógica de la funcion, en la lógica usando el nombre que pusiste a la función se realiza las o la operacion que desees, en ese caso es solamente la suma de los dos parámetros, los cuales son asignados al nombre de la función. Este será el retorno que dará la función cuando se invoque en un módulo.
+Observa que al terminar de escribir el primer renglon y dar enter automáticamenbte se agrega el renglón End Function. Esta función recibe dos parámetros, en este caso arg1 y arg2; despues de declarar la funcion , donde se incluye su nombre y los parametros que recibe *Function sumarDos(arg1, arg2)* el siguiente paso es introducir el cuerpo o lógica de la funcion, en la lógica usando el nombre que pusiste a la función se realiza las o la operacion que desees, en ese caso es solamente la suma de los dos parámetros, los cuales son asignados al nombre de la función. Este será el retorno que dará la función cuando se invoque en un módulo.
 
 *Invocación de la función en el módulo anterior*
 Vas modificar el módulo del ejercicio uno para que quede de la siguiente manera:
@@ -47,4 +47,6 @@ MsgBox "La suma es " & sumarDos(7, 3)
 End Sub
 </code></pre>
 
-Observa que een MsgBox se invoca la función con dos parámetros: 7 y 3; como la función sumadDios regresa la suma de los parámetros que se le pasan el MsgBox  imprime el tipo de retorno de ésta. Al ejecutar el macro observarás impreso el mensaje *La suma es 10*.
+Observa que en el MsgBox se invoca la función con dos parámetros: 7 y 3; como la función sumadDios regresa la suma de los parámetros que se le pasan el MsgBox  imprime el tipo de retorno de ésta. Al ejecutar el macro observarás impreso el mensaje *La suma es 10*.
+Tu codigo completo debió quedar como sigue:
+!http://campitos-ley.whelastic.net/curso-excel/funcionsumardos.png(funcion sumarDos)!
