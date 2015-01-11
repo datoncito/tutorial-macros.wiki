@@ -2,7 +2,7 @@
 Excel tiene decenas y decenas de objetos, como libros, hojas, rangos de celdas y formas, que puedes manipular a través de VBA.
 Estos objetos de excel están arreglados por jerarquías, y unos de ellos actúan como contenedores de otros, como por ejemplo, una hoja es contenedor de un rango de celdas. Es decir, algunos objetos son contenedores de otros.
 Los objetos del mismo tipo forman una *coleccion*.
-Para referirnos  una on objeto siempre manejamos la jerarquía superio a la inferior por medio de un punto como por ejemplo:
+Para referirnos  a un objeto siempre manejamos la jerarquía superio a la inferior por medio de un punto como por ejemplo:
 <pre><code>
 Application.Workbooks("LibroJuan.xlsx")
 </code></pre>
@@ -13,4 +13,5 @@ La misma lógica aplicaría para el siguiente renglón.
 Application.Workbooks("LibroJuan.xlsx").Worksheets ("Hoja1")
 </code></pre> 
 
-Aqui estamos accediendo al objeto *Hoja1*, contenido en la colección de objetos *Worksheets*, que a su vez estan contenidas en el objeto *LibroJuan.xlsx*, que pertenece al la colección *Workbooks* y ésta a su vez al objeto *Applicaction*
+Aqui estamos accediendo al objeto *Hoja1*, contenido en la colección de objetos *Worksheets*, que a su vez estan contenidas en el objeto *LibroJuan.xlsx*, que pertenece al la colección *Workbooks* y ésta a su vez al objeto *Application*
+
