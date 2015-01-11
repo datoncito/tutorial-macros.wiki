@@ -21,3 +21,13 @@ Application.Workbooks("LibroJuan.xlsx").Worksheets("Hoja1").Range ("A1")
 </code></pre>
 
 En este ejemplo el objeto más dependiente es la celda *A1*, el objeto celda se especifica mediante la palabra *Range* seguida entre parentesis del valor de la celda deseada.
+
+Si al referenciar un objeto, omite referencias específicas excel usa los objetos activos, por ejemplo si el libro que estés usando en excel es *Book1* y tu agregas la siguiente referenciacion
+<pre><code>
+Worksheets("Hoja1").Range ("A1")
+</code></pre>
+
+Excel utilizará al objeto que los precede como si hubieras escrito al objeto *Book1*, igualmente si sabes que la hoja activa es *Sheet1*, simplemente podrías accedea ala celda *A1* con
+<pre><code>
+Range ("A1")
+</code></pre>
