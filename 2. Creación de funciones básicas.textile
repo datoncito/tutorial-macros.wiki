@@ -1,5 +1,5 @@
-<h2>Ejercicio 1.</h2> 
-Objetivo: crear y ejecutar un módulo subrutina de hola mundo
+<h2>Ejercicio 1.
+Objetivo: crear y ejecutar un módulo subrutina de hola mundo</h2>
 
 - Abrir el editor de VBA dentro de excel
 **Creación de módulo**.
