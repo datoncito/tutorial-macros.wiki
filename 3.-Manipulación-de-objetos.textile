@@ -15,3 +15,9 @@ Application.Workbooks("LibroJuan.xlsx").Worksheets ("Hoja1")
 
 Aqui estamos accediendo al objeto *Hoja1*, contenido en la colección de objetos *Worksheets*, que a su vez estan contenidas en el objeto *LibroJuan.xlsx*, que pertenece al la colección *Workbooks* y ésta a su vez al objeto *Application*
 
+Mostramos el siguiente ejemplo:
+<pre><code>
+Application.Workbooks("LibroJuan.xlsx").Worksheets("Hoja1").Range ("A1")
+</code></pre>
+
+En este ejemplo el objeto más dependiente es la celda *A1*, el objeto celda se especifica mediante la palabra *Range* seguida entre parentesis del valor de la celda deseada.
