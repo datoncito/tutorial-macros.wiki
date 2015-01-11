@@ -50,3 +50,5 @@ End Sub
 Observa que en el MsgBox se invoca la función con dos parámetros: 7 y 3; como la función sumadDios regresa la suma de los parámetros que se le pasan el MsgBox  imprime el tipo de retorno de ésta. Al ejecutar el macro observarás impreso el mensaje *La suma es 10*.
 Tu codigo completo debió quedar como sigue:
 !http://campitos-ley.whelastic.net/curso-excel/funcionsumardos.png(funcion sumarDos)!
+
+El renglón que aparece en verde con una comilla simple está comentado, es decir, el compilador no lo ejecutará nunca como una instrucción.
