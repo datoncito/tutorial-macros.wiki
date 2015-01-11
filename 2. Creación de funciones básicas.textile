@@ -4,7 +4,7 @@
 - Abrir el editor de VBA dentro de excel
 **Creación de módulo**.
 Ir a la sessión de Modulos  dar click derecho- seleccionar insertar y crear módulo, darle de nombre holaMundo. NO debe de llevar espacio en el nombre que le pongas.
-![crear modulo](http://campitos-ley.whelastic.net/curso-excel/crearmodulo.png)
+!http://campitos-ley.whelastic.net/curso-excel/crearmodulo.png(crear modulo)!
 
 
 **Crear el modulo** Un modulo es una subrutina, éste módulo es el típico hola mundo escribir el código siguiente:
@@ -21,5 +21,5 @@ En este caso el macro contiene el renglon **suma=1+5**;, se declara una variable
 En el siguiente renglon se usa una función que se llama **MsgBox**, consta de una cadena de caracteres encerradas entre comillas doble, adicionalmente se puede concatenar (pegar) una o mas variables uniéndose con el signo **&**.
 
 Al ejecutarse este modulo dentro de excel la funcón MsgBox visualizará una caja de texto en donde aparecer'a la información que coloques entre las comillas dobles, como se observa en la figura siguiente:
-![modulo 1 resultado](http://campitos-ley.whelastic.net/curso-excel/modulo1resultado.png)
+!http://campitos-ley.whelastic.net/curso-excel/modulo1resultado.png(Modulo hola mundo)!
 
