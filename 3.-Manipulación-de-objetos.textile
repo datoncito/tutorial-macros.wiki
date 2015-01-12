@@ -92,7 +92,7 @@ End Sub
 Las *Collections* tambien son considerados objetos y como tales tienen propiedades, la colección *Workbooks* tiene la propiedad *Count*, la cual nos da el numero de libros abiertos, en este ejercicio, impreso en una *MsgBox*
 
 <h2> Ejercicio 3.4</h2>
-<h3> Activar una Hoja y asiganr valor a una celda, después copiar ese valor a otra celda</h3>
+<h3> Activar una Hoja y asignar valor a una celda, después copiar ese valor a otra celda</h3>
 
 Copia el siguiente codigo en un nuevo módulo y ejecútalo
 
@@ -107,3 +107,8 @@ End Sub
 En el primer renglo activamos la Hoja número 2. En el renglón numero 2 de esa hoja asignamos el valor 45 a la celda *A5*. En el tercer renglón copiamoe el contenido de la celda *A5* a la celda *B3*
 
 Es importante que al momento de ejecutar este macro ya este insertada la hoja número 2, si no es así te marcará un error. Puedes observar que la propiedad *Activate* marca como activa la hoja sobre el objeto sobre el cual está aplicado, en este caso la hoja número 2.
+
+<h2>Ejercicio 3.5</h2>
+<h3>Agregar hojas y en las nuevas hojas asignar valor a un rango</h3>
+
+Inserta un nuevo macro con el siguiente código
