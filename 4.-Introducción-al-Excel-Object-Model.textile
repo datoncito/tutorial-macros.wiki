@@ -14,3 +14,10 @@ Cada uno de estos objetos a su vez contiene otros objetos hacia abajo de su jera
 * VBProject
 * Window
 * Worksheet
+
+A su vez el objeto *Worksheet* contiene otros objetos:
+* Comment
+* Hyperlink
+* Name
+* PageSetup
+
