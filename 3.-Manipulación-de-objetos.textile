@@ -40,3 +40,10 @@ Así por ejemplo si queres asignar el valor de una variable al contenido de una 
 <pre><code>
 Interes = Worksheets("Sheet1").Range("A1").Value
 </code></pre>
+
+La siguiente propiedad limpia el contenido dentro de una celda
+<pre><code>
+Worksheets("Sheet1").Range("A1").ClearContents
+</code></pre>
+
+
