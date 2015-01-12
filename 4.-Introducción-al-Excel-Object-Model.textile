@@ -42,3 +42,10 @@ Worksheets("hoja1")
 </code></pre>
 
 Nota que el nombre del objeto va entre comillas dobles, si no lo pones entre comillas dobles excel pensará que se trata del nombre de una variable que previamente hayas definido.
+
+Opcionalmente podrías tambien específicar el tipo de objeto por el índice que tiene en la *Collection*, en el caso de que se trate de una. Así en el ejercicio anterior si la *hoja1* esta en la posición número 1 podremos acceder a ella tambien por
+<pre><code>
+Worksheets(1)
+</code></pre>
+
+Aquí ya no se específica el número entre comillas dobles.
