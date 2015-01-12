@@ -63,3 +63,6 @@ En el segundo renglón declaramos una Variable(Msg) y le concatenamos el valor d
 En el renglón siguiente declaramos la variable *Ans* y la asignamos a la función *MsgBox* que recibe dos argumentos, el primero es el mensaje que aparecerá en la caja de mensaje y el segundo es adicionar además botones con las opciones *si* y *no*.
 En el segundo renglón agregamos una sentencia de control de tipo *If* en la que indicamos que si la variable *Ans* es no (vbNo), entonces que  aparezca una *MsgBox* con la leyenda *no pudimos saber tu nombre*.
 En el el siguiente renglón usamos una sentencia *if* similar para el caso en que se seleccione la opcion *si* (vbYes), y que aparezca la leyenda *Pudimos adivinar tu nombre*.
+
+Al ejecutar el macro observaremos la siguiente salida
+!http://campitos-ley.whelastic.net/curso-excel/ejercicio31.png(ejercicio 3.1)!
