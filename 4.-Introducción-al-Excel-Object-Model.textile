@@ -1,4 +1,4 @@
-<h1>En este capítulo se explica el concepto de obejto en excel, la jerarquía de objetos, concepto de colecciones y propiedades comunes de los objetos de excel </h1>
+<h1>En este capítulo se explica el concepto de objeto en excel, la jerarquía de objetos, concepto de colecciones y propiedades comunes de los objetos de excel </h1>
 
 Desde el punto de vista de programación en VBA, en excel todo son objetos, ordenados de acuerdo a una jerarquía definida, sienod el objeto situado en la parte superior de la jerarquía el objeto *Application*.
 
@@ -33,3 +33,10 @@ En excel también es importante el concepto de *Collection*. Estas son un conjun
 
 Como se puede observar las *Collections* son objetos en plural,  y en general se ocupan para hacer por ejemplo, operaciones para varios *Workbooks*.
 
+
+<h2>Referenciando objetos</h2>
+
+Para referenciar objetos y poder aplicar operaciones sobre ellos, ponemos el nombre de objeto y a continuacion su nombre. Por ejemplo para acceder dentro de una coleccion de objetos de tipo *Worksheets" a la hoja "hoja1" utilizamos.
+<pre><code>
+Worksheets("hoja1")
+</code></pre>
