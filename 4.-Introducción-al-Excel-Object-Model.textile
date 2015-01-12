@@ -31,3 +31,5 @@ En excel también es importante el concepto de *Collection*. Estas son un conjun
 * Charts
 * Sheets
 
+Como se puede observar las *Collections* son objetos en plural,  y en general se ocupan para hacer por ejemplo, operaciones para varios *Workbooks*.
+
