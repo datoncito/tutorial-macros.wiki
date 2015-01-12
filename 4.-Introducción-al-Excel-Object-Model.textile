@@ -63,7 +63,13 @@ Sub ejercicio4_1()
   Worksheets.Add.Name = "Mis ganancias"
   Worksheets("Mis ventas").Range("a1:a12").Copy
   Worksheets("Mis ganancias").Paste Range("C1")
+End Sub
 </code></pre>
 
-End Sub
+En el primer renglon Agregamos una *Worksheet* con la propiedad *Add* y de inmediato le asignamos un nombre
+En el segundo renglon a esa nueva *Worksheet* le vamos a asignar un valor proporcionado por el usuario en el rango de *a1:a12*.
+En el siguiente renglon agregamos otra *Worksheet* con el nombre de "Mis ganancias"
+En el siguiente renglon seleccionamos la ya creada *Worksheet* *Mis ventas* y en el rango *a1:a12* aplicamos ma propiedad *Copy*
+En el siguiente renglón seleccionamos la *Worksheet mis ganancias* y aplicamos la función *Paste* para pegar el rabgo copiado en el renglon anterior. El efecto de poner *Range("C12")* es para inddicarle que el pegado se hara a partir de la celda *C1*, si omitimos *Range("C1)* por defecto,el pegado se hará empezando en la celda *a1* que es donde se inició el copiado
+
 
