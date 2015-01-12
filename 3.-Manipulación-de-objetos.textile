@@ -46,4 +46,20 @@ La siguiente propiedad limpia el contenido dentro de una celda
 Worksheets("Sheet1").Range("A1").ClearContents
 </code></pre>
 
+<h2> Ejercicio 3.1</h2>
+<h3>Crear una subrutina para adivinar el nombre del usuario de excel</h3>
 
+Introduce en el editor de VBA el código siguiente
+<pre><code>
+Sub adivinaNombre()
+Msg = "Es tu nombre " & Application.UserName & "?"
+Ans = MsgBox(Msg, vbYesNo)
+  If Ans = vbNo Then MsgBox "no pudimos saber tu nombre"
+  If Ans = vbYes Then MsgBox "Pudimos adivinar tu nombre!!"
+End Sub
+</code></pre>
+
+En el segundo renglón declaramos una Variable(Msg) y le concatenamos el valor de la propiedad UserName del objeto *Application*, la cual da el valor de la sesión de la computadora donde se está ejecutando excel.
+En el renglón siguiente declaramos la variable *Ans* y la asignamos a la función *MsgBox* que recibe dos argumentos, el primero es el mensaje que aparecerá en la caja de mensaje y el segundo es adicionar además botones con las opciones *si* y *no*.
+En el segundo renglón agregamos una sentencia de control de tipo *If* en la que indicamos que si la variable *Ans* es no (vbNo), entonces que  aparezca una *MsgBox* con la leyenda *no pudimos saber tu nombre*.
+En el el siguiente renglón usamos una sentencia *if* similar para el caso en que se seleccione la opcion *si* (vbYes), y que aparezca la leyenda *Pudimos adivinar tu nombre*.
