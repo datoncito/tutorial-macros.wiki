@@ -66,3 +66,15 @@ En el el siguiente renglón usamos una sentencia *if* similar para el caso en qu
 
 Al ejecutar el macro observaremos la siguiente salida
 !http://campitos-ley.whelastic.net/curso-excel/ejercicio31.png(ejercicio 3.1)!
+
+<h2>Ejercicio 3.2</h2>
+<h3>Subrutina para cambair el valor de de la celda *A1* a *30.54*
+
+Introduce en el editor de VBA el siguiente codigo en un nuevo módulo
+<pre><code>
+Sub cambiarValor()
+Worksheets(1).Range("A1").Value = 30.54
+End Sub
+</code></pre>
+
+En el segundo renglon del objeto *Collection Worksheets* seleccionamos la celda *A1* y asignamos el valor de 30.54. A ejecutar el macro observaremos que en la celda *A1* aparece el valor *30.54*
