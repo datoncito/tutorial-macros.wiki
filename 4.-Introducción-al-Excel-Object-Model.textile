@@ -40,3 +40,5 @@ Para referenciar objetos y poder aplicar operaciones sobre ellos, ponemos el tip
 <pre><code>
 Worksheets("hoja1")
 </code></pre>
+
+Nota que el nombre del objeto va entre comillas dobles, si no lo pones entre comillas dobles excel pensará que se trata del nombre deuna variable que previamente hallas definido.
