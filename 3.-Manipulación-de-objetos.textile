@@ -124,6 +124,6 @@ End Sub
 En el primero renglón de la coleccion *Worksheets* escogemos la primer hoja y con la sintaxis de un punto seleccionamos la propiedad *Name* y le asignamos un valor, en este caso hacemos las cosas más interesantes y escogemos la funcion *InputBox* para que el usuario interaccione y meta el valor dentro de una cajita de dialogo.
 En el segundo renglon Volvemos a escoger la hoja 1 de la coleccion de *Workbooks*, ahora sobre ella activamos al objeto *Range*, en este caso vemos que el rango consta de dos argumentos, el primero *A1* es la esquina superior izquierda de la selección y el segundo argumento *B8* es la esquina inferior derecha del rango, es decir conforman un área, después a la propiedad *Value* del objeto *Range* asignamos un valor constante, para ello igualmente utilizamos un *InputBox* para que el usuario lo proporcione. Ejecuta el macro y observa su efecto.
 
-Para poder saber más que tipos de propiedades tienen los diferentes objetos de excel aquí está el link donde se muestran todos los de cada objeto. "http://msdn.microsoft.com/en-us/library/microsoft.office.tools.excel.worksheet_properties.aspx":Aquí están los de los objetos Worksheet
+Para poder saber más que tipos de propiedades tienen los diferentes objetos de excel aquí está el link donde se muestran todos los de cada objeto. "Aquí están las propiedades de los objetos Worksheet":http://msdn.microsoft.com/en-us/library/microsoft.office.tools.excel.worksheet_properties.aspx
 
 
