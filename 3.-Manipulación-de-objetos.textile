@@ -109,6 +109,21 @@ En el primer renglo activamos la Hoja número 2. En el renglón numero 2 de esa 
 Es importante que al momento de ejecutar este macro ya este insertada la hoja número 2, si no es así te marcará un error. Puedes observar que la propiedad *Activate* marca como activa la hoja sobre el objeto sobre el cual está aplicado, en este caso la hoja número 2.
 
 <h2>Ejercicio 3.5</h2>
-<h3>Agregar hojas y en las nuevas hojas asignar valor a un rango</h3>
+<h3>Manipulacion de objetos a través de sus propiedades</h3>
 
-Inserta un nuevo macro con el siguiente código
+En este ejercicio vamos a utilizar la propiedad *Name* del primer objeto de la coleccion *Worksheets* del libro que se encuetre activo y le asignaremos un nombre, despues asignaremos un valor a un rango de celdas del mismo.
+
+Introducir el código siguiente en un nuevo módulo
+<pre><code>
+Sub ejercicio3_5()
+  Worksheets(1).Name = InputBox("Mete el valor para la hoja uno")
+  Worksheets(1).Range("A1:B8").Value = InputBox("pollo")
+End Sub
+</code></pre>
+
+En el primero renglón de la coleccion *Worksheets* escogemos la primer hoja y con la sintaxis de un punto seleccionamos la propiedad *Name* y le asignamos un valor, en este caso hacemos las cosas más interesantes y escogemos la funcion *InputBox* para que el usuario interaccione y meta el valor dentro de una cajita de dialogo.
+En el segundo renglon Volvemos a escoger la hoja 1 de la coleccion de *Workbooks*, ahora sobre ella activamos al objeto *Range*, en este caso vemos que el rango consta de dos argumentos, el primero *A1* es la esquina superior izquierda de la selección y el segundo argumento *B8* es la esquina inferior derecha del rango, es decir conforman un área, después a la propiedad *Value* del objeto *Range* asignamos un valor constante, para ello igualmente utilizamos un *InputBox* para que el usuario lo proporcione. Ejecuta el macro y observa su efecto.
+
+Para poder saber más que tipos de propiedades tienen los diferentes objetos de excel aquí está el link donde se muestran todos los de cada objeto. "http://msdn.microsoft.com/en-us/library/microsoft.office.tools.excel.worksheet_properties.aspx":Aquí están los de los objetos Worksheet
+
+
