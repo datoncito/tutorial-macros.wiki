@@ -36,7 +36,7 @@ Como se puede observar las *Collections* son objetos en plural,  y en general se
 
 <h2>Referenciando objetos</h2>
 
-Para referenciar objetos y poder aplicar operaciones sobre ellos, ponemos el nombre de objeto y a continuacion su nombre. Por ejemplo para acceder dentro de una coleccion de objetos de tipo *Worksheets" a la hoja "hoja1" utilizamos.
+Para referenciar objetos y poder aplicar operaciones sobre ellos, ponemos el tipo de objeto y a continuacion su nombre. Por ejemplo para acceder dentro de una coleccion de objetos de tipo *Worksheets" a la hoja "hoja1" utilizamos.
 <pre><code>
 Worksheets("hoja1")
 </code></pre>
