@@ -25,3 +25,9 @@ A su vez el objeto *Worksheet* contiene otros objetos:
 
 *Nota:* Esta es una lista muy pequeña de los objetos que tiene excel, con la práctica irás conociendo y usando muchos de ellos.
 
+En excel también es importante el concepto de *Collection*. Estas son un conjunto de objetos de las mismas características, lunas de las *Collections* más usadas son las siguientes
+* Workbooks
+* Worksheets
+* Charts
+* Sheets
+
