@@ -7,3 +7,10 @@ El objeto *Application* contiene a otros objetos inmediatamente hacia abajo de s
 * Window
 * Workbook
 * WorksheetFunction
+
+Cada uno de estos objetos a su vez contiene otros objetos hacia abajo de su jerarquía, por ejemplo el objeto *Workbook* contiene a los siguientes objetos.
+* Chart
+* Name 
+* VBProject
+* Window
+* Worksheet
