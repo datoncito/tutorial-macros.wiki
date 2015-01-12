@@ -117,7 +117,7 @@ Introducir el código siguiente en un nuevo módulo
 <pre><code>
 Sub ejercicio3_5()
   Worksheets(1).Name = InputBox("Mete el valor para la hoja uno")
-  Worksheets(1).Range("A1:B8").Value = InputBox("pollo")
+  Worksheets(1).Range("A1:B8").Value = InputBox("Introduce el valor de las celdas")
 End Sub
 </code></pre>
 
