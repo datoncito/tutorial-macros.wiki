@@ -20,4 +20,8 @@ A su vez el objeto *Worksheet* contiene otros objetos:
 * Hyperlink
 * Name
 * PageSetup
+* PivotalTable
+* Range
+
+*Nota:* Esta es una lista muy pequeña de los objetos que tiene excel, con la práctica irás conociendo y usando muchos de ellos.
 
