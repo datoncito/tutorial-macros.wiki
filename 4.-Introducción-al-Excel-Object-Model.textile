@@ -1,6 +1,6 @@
 <h1>En este capítulo se explica el concepto de objeto en excel, la jerarquía de objetos, concepto de colecciones y propiedades comunes de los objetos de excel </h1>
 
-Desde el punto de vista de programación en VBA, en excel todo son objetos, ordenados de acuerdo a una jerarquía definida, sienod el objeto situado en la parte superior de la jerarquía el objeto *Application*.
+Desde el punto de vista de programación en VBA, en excel todo son objetos, ordenados de acuerdo a una jerarquía definida, siendo el objeto situado en la parte superior de la jerarquía el objeto *Application*.
 
 El objeto *Application* contiene a otros objetos inmediatamente hacia abajo de su jerarquía, los siguientes son los más usados
 * Addin
