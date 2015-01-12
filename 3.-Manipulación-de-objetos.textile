@@ -31,3 +31,7 @@ Excel utilizará al objeto que los precede como si hubieras escrito al objeto *B
 <pre><code>
 Range ("A1")
 </code></pre>
+
+Los objetos tienen propiedades. Por ejemplo un objeto de tipo Range tiene como propiedad *Value*, la cual regresr el valor al cual el objeto Range hace referencia, por ejemplo 
+<pre><code>Worksheets("Sheet").Range("A1").Value</code></pre>
+Obtiene el valor de la celda *A1*
