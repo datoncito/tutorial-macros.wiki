@@ -78,3 +78,15 @@ End Sub
 </code></pre>
 
 En el segundo renglon del objeto *Collection Worksheets* seleccionamos la celda *A1* y asignamos el valor de 30.54. A ejecutar el macro observaremos que en la celda *A1* aparece el valor *30.54*
+
+<h2>Ejercicio 3.3</h2>
+<h3> El siguiente ejercicio cuenta el número de libros abierto</h3>
+
+Introduce en un nuevo modulo el siguiente codigo
+<pre><code>
+Sub contarLibros()
+MsgBox Workbooks.Count
+End Sub
+</code></pre>
+
+Las *Collections* tambien son considerados objetos y como tales tienen propiedades, la colección *Workbooks* tiene la propiedad *Count*, la cual nos da el numero de libros abiertos, en este ejercicio, impreso en una *MsgBox*
