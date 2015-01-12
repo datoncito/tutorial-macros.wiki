@@ -50,4 +50,20 @@ Worksheets(1)
 
 Aquí ya no se específica el número entre comillas dobles.
 
+<h2>Ejercicio 4.1</h2>
+<h3>Agregar una hoja, ponerle nombre, activarla, agregarle un rango con valores, seleccionarlo, copiarlo
+crear otra otr hoja, y pegar las celdas anteriores</h3>
+
+Copia el siguiente codigo en un nuevo módulo.
+<pre><code>
+Sub ejercicio4_1()
+  Worksheets.Add.Name = "Mis ventas"
+  Worksheets("Mis ventas").Range("a1:a12").Value = InputBox("Introduce el valor de la columna ventas")
+
+  Worksheets.Add.Name = "Mis ganancias"
+  Worksheets("Mis ventas").Range("a1:a12").Copy
+  Worksheets("Mis ganancias").Paste Range("C1")
+</code></pre>
+
+End Sub
 
