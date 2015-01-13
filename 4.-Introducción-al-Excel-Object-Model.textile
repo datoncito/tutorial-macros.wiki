@@ -73,3 +73,29 @@ En el siguiente renglon seleccionamos la ya creada *Worksheet* *Mis ventas* y en
 En el siguiente renglón seleccionamos la *Worksheet mis ganancias* y aplicamos la función *Paste* para pegar el rabgo copiado en el renglon anterior. El efecto de poner *Range("C12")* es para inddicarle que el pegado se hara a partir de la celda *C1*, si omitimos *Range("C1)* por defecto,el pegado se hará empezando en la celda *a1* que es donde se inició el copiado
 
 
+<h2>Ejercicio 4.2</h2>
+<h3> Utilización de ciclo for</h3>
+Frecuentemente es necesario realizar repeticiones o barridos de libros o rangos de celdas y aplicar operaciones , el siguiente ejercicio muestra un ciclo for muy básico. Copiael siguiente código en un nuevo módulo y  ejecutalo.
+
+<pre><code>
+Sub ejercicio4_2()
+  Dim i As Integer
+For i = 1 To 10
+  i = i + 1
+  Next i
+  MsgBox ("el valor alcanzado por el ciclo es:" & i)
+
+End Sub
+
+</code></pre>
+
+El segundo renglón declara una variable  cuyo nombre es *i* y es de tipo *Integer*. Posteriormente en el diguiente renglón se declara el ciclo for, donde comienza el indice  *i* en 1 y hasta 10, la lógica es simplemente incrementar el índice en 1, en el renglon de abajo se limita el ciclo for con *Next i* el cual a su vez hace el incremento de el indice *i*. El cilco se termina al llegar al límite de 10.
+
+
+En el ejercicio anterior usamos la palabra *Dim* para designar una nueva variable cuyo nombre es *i* y su tipo es Integer. En excel existen los tipos usuales a otros lenguajes de programación, más otros propios de excel, como por ejemplo *Range*, que designa uuna variable de tipo Rango.
+En el ejercicio siguiente usaremos una esrtuctura de repetición llamada *for each* junto con un tipo de datos *Range* par iterar un rango y operar sobre sus celdas.
+
+<h2> Ejercicio 4.3 </h2>
+<h3> Ciclo *for each* para iterar una variable de tipo *Rango*</h3>
+
+Copia el siguiente codigo en un nuevo modulo y ejecútalo.
