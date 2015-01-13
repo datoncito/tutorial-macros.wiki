@@ -95,47 +95,6 @@ El segundo renglón declara una variable  cuyo nombre es *i* y es de tipo *Integ
 En el ejercicio anterior usamos la palabra *Dim* para designar una nueva variable cuyo nombre es *i* y su tipo es Integer. En excel existen los tipos usuales a otros lenguajes de programación, más otros propios de excel, como por ejemplo *Range*, que designa uuna variable de tipo Rango.
 En el ejercicio siguiente usaremos una esrtuctura de repetición llamada *for each* junto con un tipo de datos *Range* par iterar un rango y operar sobre sus celdas.
 
-<h2> Ejercicio 4.3 </h2>
-<h3> Ciclo "for each" para iterar una variable de tipo *Rango*</h3>
-
-Para llevar a cabo el siguiente ejercicio, en la hoja de excel sobre la que estas trabajando debes tener exactamente la siguiente configuración previa al macro.
-!http://campitos-ley.whelastic.net/curso-excel/ejercicio4_3.png(Ejercicio 4_3)!
-Copia el siguiente codigo en un nuevo modulo y ejecútalo.
-
-<pre><code>
-Sub ejercicio4_3()
- Dim tasa  As Single
- Dim Celda As Range
- tasa = InputBox("Introduce una tasa de interes")
- 
-  For Each Celda In Range("b2:b13")
-    Celda.Value = Celda.Value + 1
-    Cells(Celda.Row, Celda.Column + 1) = Celda.Value + Celda.Value * tasa
-  Next Celda
-
-End Sub
-</code></pre>
-
-En el segundo renglon declaramos una variable de tipo *Single* que se llama tasa, en VBA este tipo de variable es tipo flotante de 38 bits.
-En el tercer renglon declaramos una variable de tipo *Range* y la llamamos *Celda*.
-En el siguiente renglón vamos a leer ina entrada proporcionada por el usuario por medio de un *InputBox* y la asignamos a la variable tasa.
-
-En los siguientes renglones viene el ciclo *For Each*, se lee de la siguiente manera: Para cada Celda (la cual recuerda que declaramos de tipo ,Range *In* y a continuacion viene una coleccion de objetos que debes ser necesariamente del tipo que tiene el *for each* y se pone el rango sobre el cual se va a iterar o ciclar , en este caso las celdas de la *b1:b13*.
-En el siguiente renglon tenemos escrito *Celda.Value*, ya que en la primera iteracion en Range toma el primer valor y lo deposita sobre la variable Celda, es por ello que podemos tomarla como un objeto de tipo *Range* y por ende obtener su valor con la propiedad *Value*, la asignamos a su mismo valor + 1, esto lo hacemos así para trasladarnos en cada fila a la columna siguiente a la que se lee.
-
-Luego en el siguiente renglon  usamos un objeto de tipo Cells (te preguntaras porque no hemos usado la sintaxis de los ejercicios anteriores para invocar a los Worksheets, esto se debe a que si vas a trabajar sobre el worksheet actual no necesitas apoyarte de esos objetos, por defecto los objetos *Range* y *Cells* actuaran sobre el worksheet actual). Este objeto de tipo *Cells* es muy parecido al Range, solo que este actua sobre una celda especifica indicada por fila y columna como un par ordenado. En ese renglon entonces le pasamos el par ordenado para que su valor se asigne al lado del rango de iteracion (*Cells(Celda.Row, Celda.Column + 1)* ) y ya despues lo asignamos a la formula de pago de interes que es: *Celda.Value + Celda.Value * tasa*
-Finalmente el último renglon incrementa la variable Celda (Range) en uno, y asi realizara para cada Range  hasta llegar a *b13*.
-
-Hasta ahora para invocar un macro en excel tienes que irte a macros y alli buscar por nombre a tu módulo, esto es poco práctiso, sobre todo para usuarios que no conozcan mucho de macros.
-El siguente ejercicio es para que agreguemos un boton a la hoja de trabajo, y que al oprimirlo se invoque automaticamente nuestro macro que acabamos de crear.
-
-Primero en excel te vas a la pestaña de programador y en ella vas a irte al menu como se ilustra en la siguiente figura
-!http://campitos-ley.whelastic.net/curso-excel/botonmacro.png(Boton para macro)!
-
-Inmediatamente se abrirá una cja de dialogo para que selecciones un macro sobre el cual se aplicará el boton, selecciona el macro que acabamos de crear. Posteriormente puedes cambiarle la etiqueta al boton. Listo, al oprimir el boton se activará el macro, si realizas un cvambio al macro ya no hay necdesidad de volver a insertar el boton, se actualizará al nuevo macro automáticamente.
-
-La pantalla ya terminada junto con un ejemplo de cálculo queda así
-!http://campitos-ley.whelastic.net/curso-excel/ejercicio3_4final.png(ejercicio 4 2 final)!
 
 
 
