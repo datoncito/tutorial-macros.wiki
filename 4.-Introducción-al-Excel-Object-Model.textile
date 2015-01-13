@@ -96,6 +96,6 @@ En el ejercicio anterior usamos la palabra *Dim* para designar una nueva variabl
 En el ejercicio siguiente usaremos una esrtuctura de repetición llamada *for each* junto con un tipo de datos *Range* par iterar un rango y operar sobre sus celdas.
 
 <h2> Ejercicio 4.3 </h2>
-<h3> Ciclo *for each* para iterar una variable de tipo *Rango*</h3>
+<h3> Ciclo "for each" para iterar una variable de tipo *Rango*</h3>
 
 Copia el siguiente codigo en un nuevo modulo y ejecútalo.
