@@ -137,3 +137,5 @@ Inmediatamente se abrirá una cja de dialogo para que selecciones un macro sobre
 La pantalla ya terminada junto con un ejemplo de cálculo queda así
 !http://campitos-ley.whelastic.net/curso-excel/ejercicio3_4final.png(ejercicio 4 2 final)!
 
+
+
